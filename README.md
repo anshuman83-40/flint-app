@@ -22,6 +22,7 @@ Free. Windows 10 or 11. About 108 MB.
 - **Ctrl+U opens AI help.** Ask "why is this wrong?" in English, Hindi or Hinglish. Or ask for just a hint.
 - **Keeps your unsaved work** if your computer turns off.
 - **Menus in simple words**, like "Go to the error" and "Save a copy as". Help has all the keyboard shortcuts.
+- **Two colour styles**, Navy and Black, and any text size, in the View menu.
 - Runs Python, JavaScript, C, C++, Java and Go, if they are on your computer. If one is missing, Flint shows where to get it.
 
 ## AI help
@@ -37,11 +38,16 @@ The person button next to **Ask AI** shows what is connected. Sign out or change
 
 ## Your privacy
 
-Flint has no account and no tracking. Your code stays on your computer. When you ask the AI something, your question, the open file, small files it imports and your last output go to the AI you picked. Files like `.env` are never sent.
+Flint has no account and no tracking. Your code stays on your computer until you ask the AI something. Then the AI you picked gets your question, what your last run printed, and the files named in the question box. Press × next to a file your code uses to leave it out.
+
+- Files like `.env` are never sent.
+- Flint takes out the keys and passwords it recognises. It can't know them all, so check your code before you ask.
+- Links in an AI answer show their real address before they open.
+- Once a day Flint asks GitHub if there is a newer version. Nothing about you or your code is sent.
 
 ## Get a newer version
 
-Download it again from the link above and open it. Your settings and files stay.
+From version 1.2, Flint tells you at the bottom of the window when a newer one is ready. Download it again from the link above and open it. Your settings and files stay.
 
 ## Remove it
 
