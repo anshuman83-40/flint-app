@@ -10,8 +10,8 @@ Free. Windows 10 or 11. About 108 MB.
 
 ## Install
 
-1. Download **Flint-Setup.exe** and open it.
-2. Windows may say **"Windows protected your PC"**, because Flint is new and not signed yet. Click **More info**, then **Run anyway**.
+1. Download **Flint-Setup.exe**. Your browser may say it **"could harm your device"**. It says that about most new apps that are not signed yet. Click **Keep**.
+2. Open the file. Windows may say **"Windows protected your PC"** for the same reason. Click **More info**, then **Run anyway**.
 3. Flint opens by itself. Click **Try an example** and press **F5**.
 
 ## What it does
@@ -21,6 +21,7 @@ Free. Windows 10 or 11. About 108 MB.
 - **Installs missing modules** with one button.
 - **Ctrl+U opens AI help.** Ask "why is this wrong?" in English, Hindi or Hinglish. Or ask for just a hint.
 - **Keeps your unsaved work** if your computer turns off.
+- **Menus in simple words**, like "Go to the error" and "Save a copy as". Help has all the keyboard shortcuts.
 - Runs Python, JavaScript, C, C++, Java and Go, if they are on your computer. If one is missing, Flint shows where to get it.
 
 ## AI help
@@ -30,11 +31,17 @@ AI help uses your own account, so nobody else can use up your limit.
 - **Gemini:** press **Get a free key**, copy the key, then press **Paste my key**. Google says you must be 18 or older, and on the free plan Google can use what you send to improve its products. Don't send private code.
 - **ChatGPT:** press **Continue with ChatGPT** and sign in.
 
+The person button next to **Ask AI** shows what is connected. Sign out or change your key there.
+
 **Never share your key with anyone.** It is like a password.
 
 ## Your privacy
 
 Flint has no account and no tracking. Your code stays on your computer. When you ask the AI something, your question, the open file, small files it imports and your last output go to the AI you picked. Files like `.env` are never sent.
+
+## Get a newer version
+
+Download it again from the link above and open it. Your settings and files stay.
 
 ## Remove it
 
