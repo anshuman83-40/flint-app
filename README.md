@@ -10,9 +10,17 @@ Free. Windows 10 or 11. About 108 MB.
 
 ## Install
 
-1. Download **Flint-Setup.exe**. Your browser may say it **"could harm your device"**. It says that about most new apps that are not signed yet. Click **Keep**.
-2. Open the file. Windows may say **"Windows protected your PC"** for the same reason. Click **More info**, then **Run anyway**.
-3. Flint opens by itself. Click **Try an example** and press **F5**.
+1. **Download it with Chrome if you can.** In our test on 27 December 2026, Chrome saved Flint without a warning.
+2. **Using Microsoft Edge?** It stops the download and says the file **"could harm your device"**. Press **Ctrl+J** to see your downloads, then click **Keep**.
+
+   ![Edge asks if you want to keep Flint-Setup.exe. Click Keep.](edge-keep.png)
+
+3. Open **Flint-Setup.exe**. Windows may say **"Windows protected your PC"**. Click **More info**, then **Run anyway**.
+4. Flint opens by itself. Click **Try an example** and press **F5**.
+
+**Why the warnings?** Flint is new and not signed yet, so Microsoft doesn't know it. Only download Flint from this page.
+
+**No "Run anyway" button?** Then your PC has **Smart App Control** turned on, or it belongs to a school or office. It only opens apps Microsoft knows, so Flint can't be installed there yet. Please don't turn your protection off for it.
 
 ## What it does
 
