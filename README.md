@@ -24,11 +24,16 @@ Free. Windows 10 or 11. About 108 MB.
 
 ## What it does
 
+![A bracket is missing on line 11. Flint marks the place and offers to fix it](marks.png)
+
+- **Marks mistakes while you type.** Forget a bracket or write `prnt`, and Flint shows the exact place, a few plain words and a **Fix** button. It waits until you stop typing. This works for Python and JavaScript.
 - **Shows the wrong line** when your code stops with an error.
 - **Fixes misspelled imports.** Type `import numpay` and it offers `numpy`.
 - **Installs missing modules** with one button.
 - **Ctrl+U opens AI help.** Ask "why is this wrong?" in English, Hindi or Hinglish. Or ask for just a hint.
-- **Keeps your unsaved work** if your computer turns off.
+- **Finds words in all your files** with **Ctrl+Shift+F**, and jumps to where a function was made with **F12**.
+- **Opens files from File Explorer.** Drag a file onto Flint, or right-click it and pick **Open with > Flint**.
+- **Keeps your unsaved work** if your computer turns off. **Ctrl+Shift+T** brings back a file you closed.
 - **Menus in simple words**, like "Go to the error" and "Save a copy as". Help has all the keyboard shortcuts.
 - **Two colour styles**, Navy and Black, and any text size, in the View menu.
 - Runs Python, JavaScript, C, C++, Java and Go, if they are on your computer. If one is missing, Flint shows where to get it.
